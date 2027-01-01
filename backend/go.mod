@@ -5,8 +5,8 @@ go 1.26.10
 require (
 	github.com/MakeNowJust/heredoc/v2 v2.0.1
 	github.com/gin-contrib/cors v1.7.12
-	github.com/gin-contrib/sessions v1.1.6
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-contrib/sessions v1.1.7
+	github.com/gin-gonic/gin v1.13.0
 	github.com/jackc/pgx/v5 v5.14.1
 	github.com/pelletier/go-toml/v2 v2.4.3
 	google.golang.org/api v0.319.0
